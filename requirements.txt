@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+rapidfuzz
+langdetect
+textblob
+wordcloud
+matplotlib
+nltk
+tqdm
+# OPTIONAL but recommended for semantic matching across paraphrases:
+sentence-transformers
+# OPTIONAL if you’ll use Kaggle script to download datasets:
+kaggle
